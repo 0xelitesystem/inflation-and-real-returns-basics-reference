@@ -8,15 +8,19 @@ A real return is your return after subtracting inflation, and it is what actuall
 
 ## What is inside
 
-- `01-nominal-vs-real.md` the difference between the two and why real wins.
-- `02-how-inflation-erodes-purchasing-power.md` what rising prices do over time.
-- `03-the-real-return-formula.md` converting nominal to real correctly.
-- `04-why-cash-loses.md` the quiet cost of holding cash.
-- `05-tips-in-brief.md` inflation-protected bonds at a glance.
+- [01-nominal-vs-real.md](01-nominal-vs-real.md) the difference between the two and why real wins.
+- [02-how-inflation-erodes-purchasing-power.md](02-how-inflation-erodes-purchasing-power.md) what rising prices do over time.
+- [03-the-real-return-formula.md](03-the-real-return-formula.md) converting nominal to real correctly.
+- [04-why-cash-loses.md](04-why-cash-loses.md) the quiet cost of holding cash.
+- [05-tips-in-brief.md](05-tips-in-brief.md) inflation-protected bonds at a glance.
 
 ## The stance
 
 This reference explains inflation and real returns as measurement concepts. It is educational and factual. It is owned by an operator who is not a financial advisor, and nothing here is financial advice or a recommendation to buy or sell any specific investment.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
